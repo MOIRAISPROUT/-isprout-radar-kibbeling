@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-28 06:21:19.567705",
+ "gegenereerd": "2026-11-29 06:25:37.509078",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -113,10 +113,20 @@
    "omzet": 267.8,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
-   "score_nl": 30,
-   "vacatures": 0,
-   "signalen": []
+   "score_out": 43,
+   "score_nl": 59,
+   "vacatures": 1,
+   "signalen": [
+    {
+     "titel": "Flick gevraagd naar rol Frenkie nu concurrentie toeneemt: 'Dat weten we allemaal' - VoetbalPrimeur",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0hSOG0wTEdKRmRtcmRRdVZpNTlXendiMHlwT0R1MkxIVndJcnBMRmxyOE5fbzBaWlFjUmN3V0YwMHJOYkdXX29QX084SS1VcXJSYVJOMHhTdVlCUER4RUVyOHhVakRKVS12SnYxejkzRFNfa2c5RmlGazFnYVBFdGFaYkp4bVJFdDJHMEdUdkpSd3Q1OWt6TDB3b2tEU2RqWkxMWnBiRGlmUFM1d1lKcWVfb1B5X1lYNEdmUDUzODU?oc=5",
+     "datum": "Sat, 28 Nov 2026 15:42:00 GMT",
+     "bron": "Google News (vacatures)",
+     "a": 1,
+     "b": 3,
+     "groei": 0
+    }
+   ]
   },
   {
    "name": "Flynth Audit B.V.",
@@ -203,10 +213,20 @@
    "omzet": 105.3,
    "internationaal": false,
    "eigenaar": "Mo",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
+     "datum": "Wed, 15 May 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -298,18 +318,18 @@
    "omzet": 89.6,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 42,
+   "score_out": 58,
    "score_nl": 30,
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "PIA Group doet zijn zesde Noord-Hollandse overname - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVhFUkk0eVlJbFg3bjJVT2tqZWFHRlZ5QTMzZ3dndEtCb3ZRZEFjTllOWVE2dDRZQjUxLWc1YWJPbXN1clhIVmZVRXhwWHMwTVZRXzVQb2ppSVN6Qlh4MWJSQzA5Qi14cDRjNFBSUUp2bHV3Q29xeTNMREtfU0ZWeHo5TWY0RnZBcFRnNERNNTVpT2FmQkE?oc=5",
-     "datum": "Thu, 28 May 2026 07:00:00 GMT",
+     "titel": "PIA Group groeit verder na overname van Kaap Hoorn - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFlON3NEZE9MQnVENmU0SHRIZU9LYlZCQVRDQ0h0V1ZjZWpLUzNTYTFkVk92M2FBZUNHY0plSDliaTBBSy1tTzU5UGV1cHFOVE5yMU1Hc19VN1F6djd5MC1NUk9IUFlneGVLMzJFTWlqOXVmRm5JWVROVjBjc09HcHVuSGp6Yzd6LWI4UFZGS0dqZEw5TENrYWw4QnE5RHc?oc=5",
+     "datum": "Thu, 20 Jun 2024 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
-     "groei": 3
+     "groei": 7
     }
    ]
   },
@@ -413,9 +433,9 @@
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "AV-Top 50 | Visser & Visser kiest voor een autonoom groeipad in de Top 50 - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDQzbFQweVY5T1JhMG1tVmE3c0h6bFNxWk9MNFpaejBXazFaQ0Y1WWNLNldCRmFEZWdsVXVqME1rVFhkdnYxMEs0LW5iY0RjbncwYzBaSzlrV3hKVHBZRDRZa1VkMEk3Y0pHd1FEOGZLYk96OEwzQncyZFFRMjJzMGVZd1NzYTRYNHc1OWVoeEVxUmVNTVl2U05zMW5USlZpaXVLQ2lMRF9VMV9HOGplUDBjVGV2TXd3?oc=5",
-     "datum": "Thu, 26 Nov 2026 11:50:17 GMT",
+     "titel": "Ze waren lange meiden, dus kregen ze groeiremmers. En nu maken ze zich zorgen over de effecten - de Volkskrant",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1Rsd2cwZ2RrbkxzdTI5UmdvaENQT2t0VEtvaVRndGc1dFVlWEE4N0hGWFlWbVVGbjlWZ19zOVZ2MXE1NjlkeXhqc19td29fRFFXNHpOYWxINWFEbHdmSGc1ZGhBRm9SV05iUk5mRUxlMVNMalBvazRIaFlsVFBNMkpKQ1h0NFBrWkNCUXR6NXg4UFFOQXg3anFBSHplMUFZT2FheVY2TVZWVE0taHNCT0RYTkhmUVBMWWdQZlA4UWtXUWFQd1pHeFBMQWduMXE3eWpLZGxB?oc=5",
+     "datum": "Thu, 26 Nov 2026 17:00:54 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -463,7 +483,7 @@
    "omzet": 46.1,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 66,
+   "score_out": 90,
    "score_nl": 30,
    "vacatures": 0,
    "signalen": [
@@ -477,9 +497,18 @@
      "groei": 3
     },
     {
-     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
-     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
+     "titel": "De Jong & Laan doet met CROP grootste overname tot dusver - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTFPY0NGMWVyQk4tZlZXSTJTVWgxNkpfSko2U1lwcjJ0Smt0YzVfdnlWNXBCOFNnNmliQWFReXUwZmRNckxVOEhWb0h2VkFldGxUcWpjb05uU0UwODQ0ZGM3ejVET3FSSU9uazNZNWpTRHk2aFlmNDA4T0x1SHl0U3dpTVlMZXRUSU5taGlZMHc2SjdHczZkNUIydUdMUQ?oc=5",
+     "datum": "Tue, 12 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
+     "titel": "De Jong & Laan realiseert met CROP overname nummer negen - MenA.nl",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHBqTUl6SHdsWDl3aWYyX3lDaHZBN3Z1M005ZWNRZ0xUczFLS2J0UlMyR0pNZzNYT1NUd3gzaDV1VG8zQURDLTVfMDJ2VkRCZHA3OWYxdFRLSlFPQWlnTDRuelpxUWdGWU1PYlhxWm5WQUh1RGJ4SFNtVnZSX01Rc2xZOWxNakcyU1EwdW5jQ05xME5uUWVuYjJfcFpBd3F6TVNUNFFzNA?oc=5",
+     "datum": "Wed, 13 May 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -489,6 +518,15 @@
      "titel": "De Jong & Laan kondigt overname aan van branchegenoot CROP - Consultancy.nl",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUG1KVERCcjgxa2dlRzJJNnFEYnlXaTh5RkZTSlFWRUphLW1qNEI5MElOTG9Rb251eHVCdzR1aVY0ZFZzTGtPM1VmRXo5d202cC1rd0NDbVZpRnExT084Q3JaRFBWNmhfdk9tR0VBSWE0bko5ZWh4ek5DYlhwV3otVWFUcS1wcGk3ay11TTRCR1RpLURjNnRQTkxxbEvSAaIBQVVfeXFMUGs4UkdYeU1GZnRHcW0zYXRQOHlEQ3BuZXU4QmlIUXY3a2tnQVZGNWRacGpNaW9aTUVYRjh2RENrYXQ3dHJRb0x2dmFqYjFDQVprczdxMWkzSWZIYS1HR1UxY01SMTJPMU5NOVhHQ3lCQVhwWWFUZjczeHNmX0pDQnFDeTRKdzJXenREYzhCTmN5WTY3N1RVVWpBU2dJRWlyakpR?oc=5",
      "datum": "Wed, 13 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
+     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
+     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -952,10 +990,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -967,10 +1015,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
