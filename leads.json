@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-06 06:23:55.337054",
+ "gegenereerd": "2026-12-07 06:37:48.124940",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -2128,10 +2128,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 42,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Exclusief interview: CEO Rob Hermans over overname Fletcher Hotels - Hospitality Management",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXEtNWdTanVpOHo3U3hIR1lqb2RXSWtDMVJlaFNlSXJYZ0lZakNrQmRVcGJNYU5ucVhqVnJxdVBWMFJqMXFxTnRJVWZUeFQ3cWFZdmtsQ2RCbTFvRlpBLTF4bW1wTk5fQUk4VE8wRThseGpfNmNUMTRrWnRhc0FiY1Y2T2FRT0pEdGZRN2F4ajcxMGxNQVUtV3BKRGZudVZ1NTA0T2Nn?oc=5",
+     "datum": "Mon, 26 Oct 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "Horatio, Audit en Assurance B.V.",
