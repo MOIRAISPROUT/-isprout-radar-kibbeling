@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-07 06:37:48.124940",
+ "gegenereerd": "2026-12-08 06:25:43.842982",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -921,9 +921,9 @@
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
+     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
+     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -939,9 +939,9 @@
      "groei": 4
     },
     {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -968,10 +968,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -983,10 +993,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -1276,10 +1296,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 46,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
+     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    }
+   ]
   },
   {
    "name": "Audit 4you B.V.",
@@ -1925,15 +1955,6 @@
      "groei": 2
     },
     {
-     "titel": "AV-Top 50 | “Onze groeiambitie schept kansen voor medewerkers” - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkJHOUxNWllOMU43REE1RWFXeDFzQVdJRHFJRVNobEJqeUo4Sm91dGYtbTE2UGNBQ3FObFpXRGdBOFRGNXRRNU8zcGN4dTBIYVBiTDhOMVFORVFNdVhmNXRSLTVmNDVLb19GRkoxQUpETkwzcklfVDZYc2hCRXVhMUtBckV3NGhLSFhzRko0V3RiazUzZTUtbHhoWGY?oc=5",
-     "datum": "Tue, 28 Nov 2023 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
-    {
      "titel": "Belgische accountant krijgt 35 miljoen voor nieuwe overnames - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkh5eVd1dGJjcWRtem5fVkpMZTF1U0UzbThKcjFXZ2xOX0F6V0J0MGFCWXMtT21XUHV6bTNCMUtwQk16Z0ZHenlJbm41WTNUbnQwNlFLX1E4aWpQNkVIY2UzeFpjVngxOGdyaFVpMHpfOHF5Z2h1QUNqUDM3OFp2cVVxT044TjRSY2NBc1FXV1FfRVRJcFQxV0Ntcw?oc=5",
      "datum": "Mon, 29 Apr 2024 08:33:38 GMT",
@@ -1941,6 +1962,15 @@
      "a": 0,
      "b": 0,
      "groei": 3
+    },
+    {
+     "titel": "AV-Top 50 | “Onze groeiambitie schept kansen voor medewerkers” - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkJHOUxNWllOMU43REE1RWFXeDFzQVdJRHFJRVNobEJqeUo4Sm91dGYtbTE2UGNBQ3FObFpXRGdBOFRGNXRRNU8zcGN4dTBIYVBiTDhOMVFORVFNdVhmNXRSLTVmNDVLb19GRkoxQUpETkwzcklfVDZYc2hCRXVhMUtBckV3NGhLSFhzRko0V3RiazUzZTUtbHhoWGY?oc=5",
+     "datum": "Tue, 28 Nov 2023 08:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
     },
     {
      "titel": "AV-Top 50 | Hoe meer autonomie, hoe sneller je groeit als adviseur - Accountancy Vanmorgen ·",
@@ -2128,20 +2158,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 42,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Exclusief interview: CEO Rob Hermans over overname Fletcher Hotels - Hospitality Management",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXEtNWdTanVpOHo3U3hIR1lqb2RXSWtDMVJlaFNlSXJYZ0lZakNrQmRVcGJNYU5ucVhqVnJxdVBWMFJqMXFxTnRJVWZUeFQ3cWFZdmtsQ2RCbTFvRlpBLTF4bW1wTk5fQUk4VE8wRThseGpfNmNUMTRrWnRhc0FiY1Y2T2FRT0pEdGZRN2F4ajcxMGxNQVUtV3BKRGZudVZ1NTA0T2Nn?oc=5",
-     "datum": "Mon, 26 Oct 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Horatio, Audit en Assurance B.V.",
@@ -2243,20 +2263,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "'ChatGPT kan direct hoge werkdruk accountant verlichten' - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzV4NFVaSXE5bUUydi01NkxkbnFMS0kwQXROd0p1bFZQT2FpQktsMjZwdnBNdFlHaTA5ZXFVX3Uwc1BzaUNHYUNzdEtPOWgyb1hJUTMxZ2JyaHR2aXZJS3hlbGVybjJmQU56aFFGWWVOSzdzTXV6eDJYUmNZT0ItRjJKazJTN2lWS2JfVVp4RVJQS2ZfZHBmcmxzTQ?oc=5",
-     "datum": "Mon, 12 Jun 2023 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 3,
-     "b": 0,
-     "groei": 0
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Joore N.V.",
