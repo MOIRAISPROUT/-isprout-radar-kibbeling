@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08 06:25:43.842982",
+ "gegenereerd": "2026-12-09 07:08:57.603390",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -248,20 +248,10 @@
    "omzet": 91.6,
    "internationaal": true,
    "eigenaar": "Mo",
-   "score_out": 46,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Persbericht Crowe groeit door | Crowe Netherlands - Crowe",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblczVEdjeEV5YkU5anNpY2JZT01CWXVQYy1QTF9aMzF6Njh5M3A1MGdYQ2ZzRGQ2cHBDQnladzRrWmNDY1dLRzZPQW9MQWlYM3VaQkZMaGpUTW5UbFk5TkN1LXlRUlZxZWpPSHNrbzBOZjlWdERvLVJYRGlWckJYb2JOQm12U0ZkSXpaWUQ3eDB2cE16TnpnZF8ySWl1T2tidGVSSXhYckZKS2hGU1VyaUMybmlZNkNqT0hDZHNYYXlOYVM3d1BqdzhqQjVUMjRoQy1FbnkzZHk?oc=5",
-     "datum": "Mon, 02 Mar 2026 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Borrie Audit B.V.",
@@ -398,10 +388,20 @@
    "omzet": 59.9,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Floor wilde als kind altijd buiten zijn. Nu zorgt hij voor de boerderij waar hij opgroeide - National Geographic",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjlPMHZuUEtWUHFIQm9fUlktenlrYmdDdzhUMk5pSkxVeWlySy1WaDNjbV90WFpXTVg0ZkpmcGRnSWxDTlFmS3did2lkUTZSSmlZclpFVW9uV252Y01IMWt4WmpBMnJKWV9DWjlNRG03UnFpT3pBdDVyUm03aE9PU3pLU245dDNDNVlMOEx6SXlpdjZWRFVBUGdKRTBWV1NyWWxvd2tmT3Q3TU0?oc=5",
+     "datum": "Wed, 09 Dec 2026 05:03:36 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Schuiteman Audit & Assurance B.V.",
@@ -921,9 +921,9 @@
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -939,9 +939,9 @@
      "groei": 4
     },
     {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
+     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
+     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -968,20 +968,10 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -993,20 +983,10 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
