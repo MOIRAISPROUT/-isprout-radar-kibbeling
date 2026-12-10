@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-09 07:08:57.603390",
+ "gegenereerd": "2026-12-10 07:10:42.297768",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -248,10 +248,20 @@
    "omzet": 91.6,
    "internationaal": true,
    "eigenaar": "Mo",
-   "score_out": 30,
+   "score_out": 46,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Persbericht Crowe groeit door | Crowe Netherlands - Crowe",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblczVEdjeEV5YkU5anNpY2JZT01CWXVQYy1QTF9aMzF6Njh5M3A1MGdYQ2ZzRGQ2cHBDQnladzRrWmNDY1dLRzZPQW9MQWlYM3VaQkZMaGpUTW5UbFk5TkN1LXlRUlZxZWpPSHNrbzBOZjlWdERvLVJYRGlWckJYb2JOQm12U0ZkSXpaWUQ3eDB2cE16TnpnZF8ySWl1T2tidGVSSXhYckZKS2hGU1VyaUMybmlZNkNqT0hDZHNYYXlOYVM3d1BqdzhqQjVUMjRoQy1FbnkzZHk?oc=5",
+     "datum": "Mon, 02 Mar 2026 08:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    }
+   ]
   },
   {
    "name": "Borrie Audit B.V.",
@@ -388,20 +398,10 @@
    "omzet": 59.9,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Floor wilde als kind altijd buiten zijn. Nu zorgt hij voor de boerderij waar hij opgroeide - National Geographic",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjlPMHZuUEtWUHFIQm9fUlktenlrYmdDdzhUMk5pSkxVeWlySy1WaDNjbV90WFpXTVg0ZkpmcGRnSWxDTlFmS3did2lkUTZSSmlZclpFVW9uV252Y01IMWt4WmpBMnJKWV9DWjlNRG03UnFpT3pBdDVyUm03aE9PU3pLU245dDNDNVlMOEx6SXlpdjZWRFVBUGdKRTBWV1NyWWxvd2tmT3Q3TU0?oc=5",
-     "datum": "Wed, 09 Dec 2026 05:03:36 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Schuiteman Audit & Assurance B.V.",
@@ -774,7 +774,7 @@
    "omzet": 19.7,
    "internationaal": true,
    "eigenaar": "Mo",
-   "score_out": 74,
+   "score_out": 82,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
@@ -800,6 +800,15 @@
      "titel": "Stevige impuls groeistrategie de Jong & Laan met aansluiting Crowe Peak - Accountancy Vanmorgen ·",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBPZWExQjBRQTNpWGg1MjJYTXVNVnBwakRSX0MxUnQ0d0ZzSFUtcTRlc2lUN00tOUdlM1BGeHJuWTdZQ25MY3pvbWsxMkROSTNqcG5wUDc3SklXeDN0TjdGYVRvWlc3ZFlocHdOTDdGQWpFaER1bTFoWW9oeXgxQjVrT3JRZ2Rwbi1BSGVPYkxsTW5XWC00VERzb2o5RXYzMTFOTkgxcGpvbERBbk5vXzhzSUlQZHBv?oc=5",
      "datum": "Tue, 24 Jun 2025 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    },
+    {
+     "titel": "AV-Top 50 | Crowe Peak: groei gestuurd door cultuur en technologie - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhTcFdYMkpITnFrX2g2aExGYVdKT2ZCbWVHalhFR211cWd4RmdMTFVJVU1lQTFPUURHV1lNamVOQ2dSanRVOVdQQlMyVFRUOVVsWmJ3SHBpTFZnSG14SEtIcjAwOFFwZ2hoUTFjMkkwRG1SeE02d1lYcldpX2hiSldwTk56WGVQZy1HYjJMRy1Kc3JfRWU5bG1iOUpuMm81YlZF?oc=5",
+     "datum": "Wed, 29 Nov 2023 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -921,9 +930,9 @@
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
+     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
+     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -939,9 +948,9 @@
      "groei": 4
     },
     {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
+     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
+     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1421,10 +1430,19 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 42,
-   "score_nl": 30,
-   "vacatures": 0,
+   "score_out": 55,
+   "score_nl": 75,
+   "vacatures": 1,
    "signalen": [
+    {
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
+     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 2,
+     "groei": 0
+    },
     {
      "titel": "Overname Bakker & Bakker versterkt regionale ambitie Adbeco Accountants - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVNueFAxUmNFTHM0MFR2Tnk0enV4UWxHS0wyU0JrNzNLTUliTHFXRDItWHZzN2QzelhFWWMwYkNzVjNjWjdpaElJNWxiY1l6M3h3TWRyQjhVeGlEVWotc3ZEWFpJMGJpa1dKSXhzS2RKeEdaY1RKTUhSOTFSUkdsNUVpTnRUUktPZkdEdUFacGJIWGJJZHNF?oc=5",
@@ -1433,6 +1451,15 @@
      "a": 0,
      "b": 0,
      "groei": 3
+    },
+    {
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
+     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
+     "bron": "Google News (vacatures)",
+     "a": 1,
+     "b": 3,
+     "groei": 0
     }
    ]
   },
