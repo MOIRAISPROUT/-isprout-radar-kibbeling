@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-15 07:05:39.587696",
+ "gegenereerd": "2026-12-16 06:08:22.112844",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -298,10 +298,20 @@
    "omzet": 89.6,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 30,
+   "score_out": 42,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "PIA Group doet zijn zesde Noord-Hollandse overname - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVhFUkk0eVlJbFg3bjJVT2tqZWFHRlZ5QTMzZ3dndEtCb3ZRZEFjTllOWVE2dDRZQjUxLWc1YWJPbXN1clhIVmZVRXhwWHMwTVZRXzVQb2ppSVN6Qlh4MWJSQzA5Qi14cDRjNFBSUUp2bHV3Q29xeTNMREtfU0ZWeHo5TWY0RnZBcFRnNERNNTVpT2FmQkE?oc=5",
+     "datum": "Thu, 28 May 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "Steens & Partners Accountants en Adviseurs B.V.",
@@ -313,20 +323,10 @@
    "omzet": 89.6,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Jan Steen groeide op in een welvarend en kunstzinnig Leiden - Historiek",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zZC1GWTVlbXJLNXhnWE9VMHdJVHZmMDVtd0VuMFo4SFhiUWNOUVhmRHY5cnRnN0pLWi01dlVfTm5zaGdQX2xJT0x3eE1UcENwOG4tOFV5cFVRTUJKR0x2S1o3NHdTa19Yckx6a1gxcTNOa0k?oc=5",
-     "datum": "Mon, 06 Apr 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Countus Audit B.V.",
@@ -1052,23 +1052,41 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 78,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "Eshuis versterkt positie in Noord-Nederland met overname HLB Nannen - 2026 - Nieuws - Sra.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQektRaDZlQU1Ga0FKbnJyOXFQbFRrNVBlNF92bVRtUkc2TTlMNWFyV2Q2bFA3V3ZEWGQ2RlBhd0JMaG5GQTBiWU5vNV9mb0UtS2ZsU2ZhTXdzblVnTHUwTEZQVGpSczZLVUtUcXNGSWh4SkVQTE5hM25peGtjTHZsQldfRXNaOUtod3FkMjh6ZDg4TExFUE54Q1dpSkJQY1ZxZ09DdzMydzAzZms?oc=5",
-     "datum": "Mon, 14 Dec 2026 17:20:46 GMT",
+     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
+     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
      "groei": 3
     },
     {
-     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
-     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
+     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - AD.nl",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVmxfZTVGU25nX1hXTktyMUpYQWJwVjhlTnRFY0V2X04yb2twY2lDamFGTy1iRDVEUmVNR0FheGtqLTNGQTJ4bUZWZ3hnOHBoUWZSMDFVR2hUT00wOF9FMEc0bXMtMjRFMVdyUTBHNERSYmNzSk1DbDhuR2pGS1RScjY1V1dKdW9hWVNWYm5XSm5BS3ZpVWZWYmxtSEQ0QUprWFdxYzliSmd3SFh3QlB3WUVOcFVxSml1dGlYRzNuZ2tDb2p4?oc=5",
+     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
+     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - Tubantia",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGhLRzR5ZjBLNzBQRXdzb1lpR2d2ZVY3WTFHaEkzUmVGRzZqOVV3ejFHLWpyVEdiUTRBaW0tRzNlbzRNcE50QTRQVmg0WlplNHVvTDItQkVwN3RoV3VFd0ZoWE1iV0JXYi1hOWdrZmhEbWMtdUhfcThfNzJNUTUzdWNxeFhpUlY0R2w3a3NzYlJkZEVUVXlKMW9nZW91cjRqX0tYTUJETUsxR0JEN3ktMHdCZXNIOXltbVN0S3lpTkI1SW5KNXNyd0toMXY?oc=5",
+     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
+     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - De Gelderlander",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY084SFhtaGkyaEhzbGFWYTdjNk5lYzVHXzdYMDdqZE9EWkJDVWJ3SFltZXZfMG9oZllqWU9XVTZYTmNnM2V4bVRDWm81NlRqZ2xkVDJhT3ZpLXZUZjFTWDBMVVpkUlJEY3RZWldUN1l6N1dvb0tFN0RmT0p5dTg3YWZ1cXRrb2NSbjVDT1RoNmJTemVNSGlBR3NfdmpjWHlFSUpoem8xNE5iM3I4bFRBZEs5U2VUTVBudE5BcGZrX1N1cHAyeUdRTkdmdHBPMlliaEE?oc=5",
+     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1441,19 +1459,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 68,
-   "score_nl": 100,
-   "vacatures": 2,
+   "score_out": 55,
+   "score_nl": 75,
+   "vacatures": 1,
    "signalen": [
-    {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - De Drontenaar",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFcxRm53SlZ0OUZFRGlJS21WWTRMaU9zQ2lRS0hSWUh2eWRGYXp0WGVjWjhKWlA2eUQwNU1lRVlnV3daMGxlOXZFWWJBVEp6SkNHZDN2OWk0RXBHLVFBaU0zVlE3S0NfUW1LQVBaWVlOVndzeTV4eVQyTkZKOFlIUUdxQ2NiYWlzRUQ3M2Nhbkt6b3NkYnpSZ0pOR2ZINm80SnVCLXVYWVFBanRwQUNsbXhn?oc=5",
-     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 2,
-     "groei": 0
-    },
     {
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
@@ -1471,15 +1480,6 @@
      "a": 0,
      "b": 0,
      "groei": 3
-    },
-    {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - De Drontenaar",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFcxRm53SlZ0OUZFRGlJS21WWTRMaU9zQ2lRS0hSWUh2eWRGYXp0WGVjWjhKWlA2eUQwNU1lRVlnV3daMGxlOXZFWWJBVEp6SkNHZDN2OWk0RXBHLVFBaU0zVlE3S0NfUW1LQVBaWVlOVndzeTV4eVQyTkZKOFlIUUdxQ2NiYWlzRUQ3M2Nhbkt6b3NkYnpSZ0pOR2ZINm80SnVCLXVYWVFBanRwQUNsbXhn?oc=5",
-     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
-     "bron": "Google News (vacatures)",
-     "a": 1,
-     "b": 3,
-     "groei": 0
     },
     {
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
