@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-17 06:10:32.743257",
+ "gegenereerd": "2026-12-18 06:03:54.556064",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -203,10 +203,20 @@
    "omzet": 105.3,
    "internationaal": false,
    "eigenaar": "Mo",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
+     "datum": "Wed, 15 May 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -1052,23 +1062,23 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 90,
+   "score_out": 78,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - De Gelderlander",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY084SFhtaGkyaEhzbGFWYTdjNk5lYzVHXzdYMDdqZE9EWkJDVWJ3SFltZXZfMG9oZllqWU9XVTZYTmNnM2V4bVRDWm81NlRqZ2xkVDJhT3ZpLXZUZjFTWDBMVVpkUlJEY3RZWldUN1l6N1dvb0tFN0RmT0p5dTg3YWZ1cXRrb2NSbjVDT1RoNmJTemVNSGlBR3NfdmpjWHlFSUpoem8xNE5iM3I4bFRBZEs5U2VUTVBudE5BcGZrX1N1cHAyeUdRTkdmdHBPMlliaEE?oc=5",
-     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
+     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
+     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
      "groei": 3
     },
     {
-     "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
-     "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
+     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - De Gelderlander",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY084SFhtaGkyaEhzbGFWYTdjNk5lYzVHXzdYMDdqZE9EWkJDVWJ3SFltZXZfMG9oZllqWU9XVTZYTmNnM2V4bVRDWm81NlRqZ2xkVDJhT3ZpLXZUZjFTWDBMVVpkUlJEY3RZWldUN1l6N1dvb0tFN0RmT0p5dTg3YWZ1cXRrb2NSbjVDT1RoNmJTemVNSGlBR3NfdmpjWHlFSUpoem8xNE5iM3I4bFRBZEs5U2VUTVBudE5BcGZrX1N1cHAyeUdRTkdmdHBPMlliaEE?oc=5",
+     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1087,15 +1097,6 @@
      "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
      "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "Contaxus uit Volendam is overname nummer 10 voor De Jong & Laan - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejludzRTRzh2aTZJQVdadFJQVHowaFJuV2cwSHdmNXFTRWtLOTJyc1V4MHlLZGFacm1pbzJwa1B2SlAwNk1qSGVvQzNTdWZhd1ZkcmNTazVZeV9rSFNNX1JvODdQY1o1NnFuQ0JQNFNBdVhHeldjclNSZ0ZFZ0MyS2dHZkdhWjNkM2hfVG5qeU1GbDRFWHJOcGJmWmw?oc=5",
-     "datum": "Wed, 24 Jun 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1323,19 +1324,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 38,
    "score_nl": 30,
    "vacatures": 0,
    "signalen": [
-    {
-     "titel": "Omzet accountantspraktijk KPMG daalt, adviespraktijk groeit - KPMG International",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnlCNDBLa1Eydzl1QWJEM1p1eXJ4TEZJUUpvYUZQaDc3RHZhakozc21xUFFZWnZBZ0kyMEtabVVyeF9lV0lNWjZzQWdBZVlwTzgtdGMtT2hFNFZTTnNHVWEyLTVpbEw5dm9FZTB1dDBZRlE2cVdoaUNodHZuaks2cEJmRE9Lb2NuWDJIWnY5alpYRnJKNnRaVGYzcWlCUWNNRzRBS00tX09EYkJjekVMeW1ONUpoeGwycGtnSGRjemFodTdDbXllZnZpYw?oc=5",
-     "datum": "Wed, 16 Dec 2026 23:09:34 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
     {
      "titel": "Audit & assurance voeren de uitbundige wereldwijde groei van BDO aan - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDVZamNqTnhOUVpVMm1DUkZzcm9kM1RtTHo2OWwyQkhLU08tdG1wbUplWTlhVWtxUjNFRmZLLWJiUVJ6eFRQOTlWcVRfaERlRURmQXRuUnVtUUdTMGVFb2ZNN29RR1ZSTVBmYlZST3NrQ2tubW9BTkFfTWVNMU9QVlhxczBaT2wxOHlkeERoVVRGWDVlYUdUQ1FPRFEtakpKa1dz?oc=5",
