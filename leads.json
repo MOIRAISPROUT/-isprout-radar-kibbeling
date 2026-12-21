@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-20 06:01:03.181231",
+ "gegenereerd": "2026-12-21 06:26:50.430831",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -203,20 +203,10 @@
    "omzet": 105.3,
    "internationaal": false,
    "eigenaar": "Mo",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
-     "datum": "Wed, 15 May 2024 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -433,20 +423,10 @@
    "omzet": 68.9,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 42,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Capital A neemt belang in fusie van accountantskantoren - mena.nl",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUtBd0x0a3JVR1g2YTRoTDY0YnY3ckctQUs1U2R4VWhJN0VXLW5Ud25mR1B4aVdvcE5FUXFBeWlSYWY3TGVfRjFMa0RQbmFfaWRHTTVacWdHenNYUlVIZC16RkxLeWZSb1R4STN6UmU2NU1LWE90WDNRdURHNkNKOXh5WHliVDBiNFZzNzFUeGx6aW4wZk9naUpqMDVrMnNTbjVfZw?oc=5",
-     "datum": "Wed, 29 May 2024 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Verstegen accountants en adviseurs B.V.",
@@ -827,9 +807,9 @@
      "groei": 2
     },
     {
-     "titel": "Stevige impuls groeistrategie de Jong & Laan met aansluiting Crowe Peak - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBPZWExQjBRQTNpWGg1MjJYTXVNVnBwakRSX0MxUnQ0d0ZzSFUtcTRlc2lUN00tOUdlM1BGeHJuWTdZQ25MY3pvbWsxMkROSTNqcG5wUDc3SklXeDN0TjdGYVRvWlc3ZFlocHdOTDdGQWpFaER1bTFoWW9oeXgxQjVrT3JRZ2Rwbi1BSGVPYkxsTW5XWC00VERzb2o5RXYzMTFOTkgxcGpvbERBbk5vXzhzSUlQZHBv?oc=5",
-     "datum": "Tue, 24 Jun 2025 07:00:00 GMT",
+     "titel": "AV-Top 50 | Crowe Peak: groei gestuurd door cultuur en technologie - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhTcFdYMkpITnFrX2g2aExGYVdKT2ZCbWVHalhFR211cWd4RmdMTFVJVU1lQTFPUURHV1lNamVOQ2dSanRVOVdQQlMyVFRUOVVsWmJ3SHBpTFZnSG14SEtIcjAwOFFwZ2hoUTFjMkkwRG1SeE02d1lYcldpX2hiSldwTk56WGVQZy1HYjJMRy1Kc3JfRWU5bG1iOUpuMm81YlZF?oc=5",
+     "datum": "Wed, 29 Nov 2023 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1014,20 +994,10 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -1082,7 +1052,7 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 90,
+   "score_out": 78,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
@@ -1114,18 +1084,9 @@
      "groei": 3
     },
     {
-     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - de Stentor",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWdwU1ZmNmFUSlB3MnctLWw2QzQ5Z1RpRHRYSkkyNElLd2RGdlVJc1pMMjlNTnBUVWpzZDN3Q0VLQ1NUMGo0cUM2TkMzeDhrdDJSejNabEZINGVzV0xQVUMtNVRaTC1FZlNUUWdWdnRjOVR5djREOXJjWXBmY01PZEVSRDVQZUR3V1pPaWVkVF9RUTh0QkQtdmR4anVGc2dScHppdE9CWWNkUEdsTWNWckloZmxoRFFZcERRbTM5eGM1NmVTUHdhRlZJLVYtUQ?oc=5",
-     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "Contaxus uit Volendam is overname nummer 10 voor De Jong & Laan - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejludzRTRzh2aTZJQVdadFJQVHowaFJuV2cwSHdmNXFTRWtLOTJyc1V4MHlLZGFacm1pbzJwa1B2SlAwNk1qSGVvQzNTdWZhd1ZkcmNTazVZeV9rSFNNX1JvODdQY1o1NnFuQ0JQNFNBdVhHeldjclNSZ0ZFZ0MyS2dHZkdhWjNkM2hfVG5qeU1GbDRFWHJOcGJmWmw?oc=5",
-     "datum": "Wed, 24 Jun 2026 07:00:00 GMT",
+     "titel": "Fusie tussen HLB Blömer en VERDER Accountants - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUZiSERvMFhXR0NRb0hTdXJOQzViaHdhR1lHYzFiQ3RYX2xHcktrUU9uc3ZMVnJfTmN3Ym83VGpZajFtS3IzTy1hTHBZRS0yMnZ1dXRwM0pXYW1MOGQzbnRTUkhuU3dZbW5UTnNlUkM4QWdnemRHd0h1QnB1RHB5b2l5R1YzNnc?oc=5",
+     "datum": "Tue, 30 Apr 2024 11:15:15 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1541,20 +1502,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Toezichthouders groeiden in vijftien jaar met 60 procent - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTV0Y2FPZFNQa2dDYTdVZVZwOUY3NTFva2swVVZMTldLVHBFQk5jVl9WTHd5QnJHZzY2WC1YdnVqbDZSMExmYWpfU1BsQnFlS24yZUZyaEJzLXNWWEVVLVNZeEpyRTVJMExtVHZVcDdZRjJrU2QzUkRGd0dSMmdlNk9qUWVGRG9kMFRnaFBDWUVhVDBySHRQSGJUVHZ4dw?oc=5",
-     "datum": "Mon, 07 Sep 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Berkenrode Audit B.V.",
