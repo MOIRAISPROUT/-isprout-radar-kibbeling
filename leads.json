@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-21 06:26:50.430831",
+ "gegenereerd": "2026-12-22 06:14:51.672621",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -203,10 +203,20 @@
    "omzet": 105.3,
    "internationaal": false,
    "eigenaar": "Mo",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames | \"Er gebeurt op dit moment heel erg veel bij ETL\" - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnc0NE96bzFrQ0lPbnlXVmU1REQ0WU1aTGQ0QW9rVVlIakM3OU0xenB5eXZSd2lxR3JxcmlzdW5GQW0yajBOc21ldWEzcGRodGJmanVhN1Y0T1FINjh1WEQ5QTY2X3V6NHFUSEtxRWMyZnAwaWZBRVZxMmFodngtS3VMbWRGVThUbjh2d1dqQjJhYzdHS05CMUJZZTNwMDh4cHZBWHM4b3VkX3RtaUp4RW05OXc?oc=5",
+     "datum": "Wed, 15 May 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Moore MKW Audit B.V.",
@@ -807,9 +817,9 @@
      "groei": 2
     },
     {
-     "titel": "AV-Top 50 | Crowe Peak: groei gestuurd door cultuur en technologie - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhTcFdYMkpITnFrX2g2aExGYVdKT2ZCbWVHalhFR211cWd4RmdMTFVJVU1lQTFPUURHV1lNamVOQ2dSanRVOVdQQlMyVFRUOVVsWmJ3SHBpTFZnSG14SEtIcjAwOFFwZ2hoUTFjMkkwRG1SeE02d1lYcldpX2hiSldwTk56WGVQZy1HYjJMRy1Kc3JfRWU5bG1iOUpuMm81YlZF?oc=5",
-     "datum": "Wed, 29 Nov 2023 08:00:00 GMT",
+     "titel": "Stevige impuls groeistrategie de Jong & Laan met aansluiting Crowe Peak - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlBPZWExQjBRQTNpWGg1MjJYTXVNVnBwakRSX0MxUnQ0d0ZzSFUtcTRlc2lUN00tOUdlM1BGeHJuWTdZQ25MY3pvbWsxMkROSTNqcG5wUDc3SklXeDN0TjdGYVRvWlc3ZFlocHdOTDdGQWpFaER1bTFoWW9oeXgxQjVrT3JRZ2Rwbi1BSGVPYkxsTW5XWC00VERzb2o5RXYzMTFOTkgxcGpvbERBbk5vXzhzSUlQZHBv?oc=5",
+     "datum": "Tue, 24 Jun 2025 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -917,47 +927,10 @@
    "omzet": 7.4,
    "internationaal": true,
    "eigenaar": "Mo",
-   "score_out": 70,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Schaalbaar IT-beheer sluit naadloos aan bij het snelgroeiende Reanda - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjRSUDRFeXE5dllqQmlUcXZKS3RQbE85UmZvQlB5U2Q1OUZzUHRRSFZsOGEzeTkwcjljdkVzUElQSldqclNJZnhoNzZGSkZheFVjdFB0N3FhMHpwVWk0bU1VeE9XTXhha3c3eUNRbzI3TXEyOVFGRmZkdTJPa0VfQ2JFZ0VESGZOSGdRWmx3aHlvcEwwZnJxZnRPZzVUcFBQZmRpbEhuUWNjbzgyeGVDZl8yV0ZkekY4WUJkMDlpLVVHa3BOcTBHMHdtOA?oc=5",
-     "datum": "Thu, 30 Jul 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
-    {
-     "titel": "AV-Top 50: omzet grootste accountantskantoren groeit met 8 procent - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkttdHJTSzl6M0xUdVpoOFl5MTFEZm50T3lQMmVIRnNJQl94NFVxSlVEQm9iTUtYc0lpREpDQTczdHFYaERjV2tvQlVOaHhCYVJ0V1Y5UW9UaDdlMjI5emZqZkQ0N0l4cG1UODU0LXFKNHAyMmNDOW9uODRZamEzbUhjUm9xWjhRblJtRW1hbmJfelJjdjJjeWl3RHE4RzdpTVphM21EVEhQLTg?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    },
-    {
-     "titel": "AV-Top 50 | Assurance Top 30: beperkte groei in een markt die nauwelijks groter wordt - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1hGZU5EQnZvR003VURfZlQ3VFVRWmpFMXJybmJfeXpXUVI2Q0FmcXFVVHpORG9QZVpkSHg2TjZYV1Qtck1WV0RNNzhJYjFXUGY0ZW5GQzFMZzJ3RHlYQVBxNzBlS3MxdEJ6dHhFc3d2aFZXV2V4bFdZc2twZDh3Q1R1QXJqUmlDZmljaGw3MF9SR3ZZNU05MEYtNFIyNnhIcWhLMUJfaW11bk52c0ZTakV5UHBTLUFtWm1OdjhJTTRleWRzeVhpUGFB?oc=5",
-     "datum": "Thu, 26 Nov 2026 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    },
-    {
-     "titel": "AV-Top 50 | Assurance Top 30 2025: groei, focus en nieuwe auditspelers - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFJQS3ZwNHozazZ3TkV5N2NDcURuWk5ISTdScUludU5qZFpCUFVsYWVMQ3JlZHA2UmJOeTZHOWdldGhySERGUGhnS3pYbUlYd0k4TzRrald0cFpEd1BCMGNaWDYxZUxZWU9fYzUzblhPNG1WcVhib1AzZDNiUnFZUzE5UU0wUC1qZ2NpYnBUbGZaN19JWDUzdnE5Um82YkJSRlpXak9VTEFOQjBjMzVaQVZZbU8?oc=5",
-     "datum": "Thu, 27 Nov 2025 08:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amersfoort B.V.",
@@ -969,20 +942,10 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 54,
+   "score_out": 30,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
-     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 6
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -1052,7 +1015,7 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 78,
+   "score_out": 66,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
@@ -1078,15 +1041,6 @@
      "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
      "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "Fusie tussen HLB Blömer en VERDER Accountants - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUZiSERvMFhXR0NRb0hTdXJOQzViaHdhR1lHYzFiQ3RYX2xHcktrUU9uc3ZMVnJfTmN3Ym83VGpZajFtS3IzTy1hTHBZRS0yMnZ1dXRwM0pXYW1MOGQzbnRTUkhuU3dZbW5UTnNlUkM4QWdnemRHd0h1QnB1RHB5b2l5R1YzNnc?oc=5",
-     "datum": "Tue, 30 Apr 2024 11:15:15 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1314,20 +1268,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Audit & assurance voeren de uitbundige wereldwijde groei van BDO aan - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDVZamNqTnhOUVpVMm1DUkZzcm9kM1RtTHo2OWwyQkhLU08tdG1wbUplWTlhVWtxUjNFRmZLLWJiUVJ6eFRQOTlWcVRfaERlRURmQXRuUnVtUUdTMGVFb2ZNN29RR1ZSTVBmYlZST3NrQ2tubW9BTkFfTWVNMU9QVlhxczBaT2wxOHlkeERoVVRGWDVlYUdUQ1FPRFEtakpKa1dz?oc=5",
-     "datum": "Thu, 10 Dec 2026 14:37:32 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Audit 4you B.V.",
@@ -1459,9 +1403,9 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 55,
-   "score_nl": 75,
-   "vacatures": 1,
+   "score_out": 68,
+   "score_nl": 100,
+   "vacatures": 2,
    "signalen": [
     {
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
@@ -1480,6 +1424,15 @@
      "a": 0,
      "b": 0,
      "groei": 3
+    },
+    {
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
+     "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
+     "bron": "Google News (vacatures)",
+     "a": 1,
+     "b": 3,
+     "groei": 0
     },
     {
      "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
