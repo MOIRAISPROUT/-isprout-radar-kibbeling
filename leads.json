@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-23 06:14:11.731581",
+ "gegenereerd": "2026-12-24 06:10:27.532296",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -298,7 +298,7 @@
    "omzet": 89.6,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 54,
+   "score_out": 42,
    "score_nl": 30,
    "vacatures": 0,
    "signalen": [
@@ -306,15 +306,6 @@
      "titel": "PIA Group doet zijn zesde Noord-Hollandse overname - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVhFUkk0eVlJbFg3bjJVT2tqZWFHRlZ5QTMzZ3dndEtCb3ZRZEFjTllOWVE2dDRZQjUxLWc1YWJPbXN1clhIVmZVRXhwWHMwTVZRXzVQb2ppSVN6Qlh4MWJSQzA5Qi14cDRjNFBSUUp2bHV3Q29xeTNMREtfU0ZWeHo5TWY0RnZBcFRnNERNNTVpT2FmQkE?oc=5",
      "datum": "Thu, 28 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "PIA Group nadert top 10 door overname Omnyacc - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1VRdXJ1SHdRa1pfeUJCQUMzQzdvVWxmQ3FtS0lSbjdNbTFGNmdXN0xxSFQ3eDlScjJ5aFk5eUs2M2lSVmM5WVB2S2g3R2lYbWpWcHBJSVV6clRHcG1jMUpkODJpeU0tbFdBdW1qdlZuUVozS2hZYmRUeENRQ25EYThvbkxCbVhvWnpHN2lrTQ?oc=5",
-     "datum": "Mon, 01 Sep 2025 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -432,10 +423,20 @@
    "omzet": 68.9,
    "internationaal": false,
    "eigenaar": "Tom",
-   "score_out": 30,
+   "score_out": 42,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Capital A neemt belang in fusie van accountantskantoren - mena.nl",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUtBd0x0a3JVR1g2YTRoTDY0YnY3ckctQUs1U2R4VWhJN0VXLW5Ud25mR1B4aVdvcE5FUXFBeWlSYWY3TGVfRjFMa0RQbmFfaWRHTTVacWdHenNYUlVIZC16RkxLeWZSb1R4STN6UmU2NU1LWE90WDNRdURHNkNKOXh5WHliVDBiNFZzNzFUeGx6aW4wZk9naUpqMDVrMnNTbjVfZw?oc=5",
+     "datum": "Wed, 29 May 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "Verstegen accountants en adviseurs B.V.",
@@ -851,20 +852,10 @@
    "omzet": 16.0,
    "internationaal": false,
    "eigenaar": "Mo",
-   "score_out": 43,
-   "score_nl": 59,
-   "vacatures": 1,
-   "signalen": [
-    {
-     "titel": "Zuid-Koreanen zoeken bij waarzeggers naar houvast over de toekomst. ‘Een goede remedie voor zorgen over later’ - nrc.nl",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbEl6QTRtOUdfWHpIbUlsdXk0S2NlRWhaeTMyV1VSczJ1SlFUY2x2YklwZkJOT3JCMTEwc2hralc3X1g4WC1MUi1NdW5xRkg4Wnl2dnZpWEpnWk4yVHBKbEtOWTNJZVQ0ZDhxZDhHai1IUGt4RTVkTkJHUWdSc0g4ZllZR0Nkc1BZbzBmYVFnTDBJRWxBZmlBZHZQM0tfeTZFYVVxbmlmeksweXVEZFJPWkgzWHdnYjFfUWxXaVpBMHdTNVNGbTRkWGpVdldYbWFhWFJCZnktdTlFbndLUXNTWDFCODZWWlNF?oc=5",
-     "datum": "Tue, 22 Dec 2026 17:00:00 GMT",
-     "bron": "Google News (vacatures)",
-     "a": 1,
-     "b": 3,
-     "groei": 0
-    }
-   ]
+   "score_out": 30,
+   "score_nl": 30,
+   "vacatures": 0,
+   "signalen": []
   },
   {
    "name": "Wesselman Registeraccountants B.V.",
@@ -988,10 +979,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "Auren Audit & Assurance Amsterdam B.V.",
@@ -1003,10 +1004,20 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Fusies en overnames in de accountancy: Gebrek aan opvolging grote aanjager - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM08tcU1OTWNQQkx0N2VEcUtDTTZxZVFxNV95WFNGeTZRY1VXLXllbmt0QmF0cjZmd0YwQzE2MWRDUXdQWFR6XzBFVnF3MmxIUE4xLVVtMEZrb0F2ejRtcU9lZE1ab0lWNUlqTDRwenhscmZVcVNybmpGSVpFSENkR3Y3M3E1bks0WTBsZWNab2pRMTRKYkt1TmZzM3ktSVcwSHRwbF9INHRhTDdB?oc=5",
+     "datum": "Wed, 25 Apr 2018 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 6
+    }
+   ]
   },
   {
    "name": "HLB Den Hartog Accountants & Consultants",
@@ -1023,18 +1034,18 @@
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "Van Oers groeit dankzij acquisitie door naar top 20 - Accountant.nl",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLV83OS1jdEdJOXB0YjljXzRlaExoaTgxMnJhOFhnNXJONkQzak9qVkcySUxkcjdZblpLZmdwWFpGa3dKZTBNeTNZRGMxTE90eGYtVkdRVUdwRllETmJHMkFQU3dwTHVzV3pOM3JyVWhwbUh2a004bkVpMWFENUdudzBSenA0a0xPYnREUVFpQThibWl2Wm5v?oc=5",
-     "datum": "Thu, 25 Jun 2026 07:00:00 GMT",
+     "titel": "Van Oers groeit naar 600 medewerkers met aansluiting HLB Den Hartog - Consultancy.nl",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREdnYWJURUQxaGNSeVRMa1FUbkljcEZSYVN4Nkg5Y3pkcDNYUTltS29jZ2dScjdlaWlhY2ljRHlHdlJqSlpFOVd1V3AxYU81X19FV29TUEFWb05BcmxlTWZKd202S1NheXBfaHFWamNBS0RuSTh0UkZEc2NoWWZhM3VDbDBxbk5POFZmak5abHhpeE5HdEJaVFpCdTBsX0lreTR0VXJyVFhGMXPSAbABQVVfeXFMT05lTVdjZ3Z4eEs4MkNoWGxyeTc0VkVGbXJBVmxlNkFsdnk3RHFXZUFsWlFQZ0NtTmJ2RnpCRHQyRUpQWGYwaDZpOG80WWdVUGRZR0tjamVVSjFZRURpYUV1aGxzZWV0ZTh5N2FibW9QaV8xMHBnLUdveU9FTnJLN0JJbG5xTFZYZ1U3LVZYVlhpLUozcTlvWkJBbDZ4R0taYlNDVnE3Vm1Db19OY0psY0Q?oc=5",
+     "datum": "Mon, 04 May 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
      "groei": 4
     },
     {
-     "titel": "Van Oers groeit naar 600 medewerkers met aansluiting HLB Den Hartog - Consultancy.nl",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREdnYWJURUQxaGNSeVRMa1FUbkljcEZSYVN4Nkg5Y3pkcDNYUTltS29jZ2dScjdlaWlhY2ljRHlHdlJqSlpFOVd1V3AxYU81X19FV29TUEFWb05BcmxlTWZKd202S1NheXBfaHFWamNBS0RuSTh0UkZEc2NoWWZhM3VDbDBxbk5POFZmak5abHhpeE5HdEJaVFpCdTBsX0lreTR0VXJyVFhGMXPSAbABQVVfeXFMT05lTVdjZ3Z4eEs4MkNoWGxyeTc0VkVGbXJBVmxlNkFsdnk3RHFXZUFsWlFQZ0NtTmJ2RnpCRHQyRUpQWGYwaDZpOG80WWdVUGRZR0tjamVVSjFZRURpYUV1aGxzZWV0ZTh5N2FibW9QaV8xMHBnLUdveU9FTnJLN0JJbG5xTFZYZ1U3LVZYVlhpLUozcTlvWkJBbDZ4R0taYlNDVnE3Vm1Db19OY0psY0Q?oc=5",
-     "datum": "Mon, 04 May 2026 07:00:00 GMT",
+     "titel": "Van Oers groeit dankzij acquisitie door naar top 20 - Accountant.nl",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLV83OS1jdEdJOXB0YjljXzRlaExoaTgxMnJhOFhnNXJONkQzak9qVkcySUxkcjdZblpLZmdwWFpGa3dKZTBNeTNZRGMxTE90eGYtVkdRVUdwRllETmJHMkFQU3dwTHVzV3pOM3JyVWhwbUh2a004bkVpMWFENUdudzBSenA0a0xPYnREUVFpQThibWl2Wm5v?oc=5",
+     "datum": "Thu, 25 Jun 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1061,14 +1072,14 @@
    "omzet": null,
    "internationaal": true,
    "eigenaar": "",
-   "score_out": 66,
+   "score_out": 54,
    "score_nl": 38,
    "vacatures": 0,
    "signalen": [
     {
-     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - De Gelderlander",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY084SFhtaGkyaEhzbGFWYTdjNk5lYzVHXzdYMDdqZE9EWkJDVWJ3SFltZXZfMG9oZllqWU9XVTZYTmNnM2V4bVRDWm81NlRqZ2xkVDJhT3ZpLXZUZjFTWDBMVVpkUlJEY3RZWldUN1l6N1dvb0tFN0RmT0p5dTg3YWZ1cXRrb2NSbjVDT1RoNmJTemVNSGlBR3NfdmpjWHlFSUpoem8xNE5iM3I4bFRBZEs5U2VUTVBudE5BcGZrX1N1cHAyeUdRTkdmdHBPMlliaEE?oc=5",
-     "datum": "Tue, 15 Dec 2026 19:00:30 GMT",
+     "titel": "Van Twente tot Groningen: accountantskantoor Eshuis vergroot zijn werkgebied door overname - de Stentor",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWdwU1ZmNmFUSlB3MnctLWw2QzQ5Z1RpRHRYSkkyNElLd2RGdlVJc1pMMjlNTnBUVWpzZDN3Q0VLQ1NUMGo0cUM2TkMzeDhrdDJSejNabEZINGVzV0xQVUMtNVRaTC1FZlNUUWdWdnRjOVR5djREOXJjWXBmY01PZEVSRDVQZUR3V1pPaWVkVF9RUTh0QkQtdmR4anVGc2dScHppdE9CWWNkUEdsTWNWckloZmxoRFFZcERRbTM5eGM1NmVTUHdhRlZJLVYtUQ?oc=5",
+     "datum": "Tue, 15 Dec 2026 08:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1078,15 +1089,6 @@
      "titel": "PIA Group zet met overname HLB Belgium in op mondiale consolidatiegolf - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjRHbmF5eXVTNEtKRnV4ZmJHRXVZbEdwRl9DS3FuNF9ScXdxRDdSM0lJaGVlcFZENnZOaE5QVjlqSDBzZEhjX1EwNmFtZnFMX0QxeHNWaU1OX0t6M1gzQmdLeHBLVl9QX0wwdmR2dl9Rb2k5WnQ4SzY0YVR3ZVJoMDNFamctOUlERW9BaE1IS0JQdzdiQVN1akxVYnNNYXFIaURJT21NSFpJRDVzeERKSA?oc=5",
      "datum": "Wed, 11 Jun 2025 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "De Jong & Laan rondt overname af van CROP accountants & adviseurs - Accountantweek",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFRLcXkxc0Y0X1h1dVh1RUlXRHhpV3JyM1V6d0t4dmNxMUNRMGJQclpuNHlhQW9VV1VXOFc0SW11ZzBKeEdUcm05ajZOd3ROemFWeTdvcmZybGJSZEJEQVZvSmRDVld1UVhlcFdVbHUwckNnOEdBdEk2eDFVQ2tuRUMtbE9kNmNEWFR2S2ZtMjlqeUQ3Nmg4V1BJdmU?oc=5",
-     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1454,8 +1456,8 @@
    "vacatures": 3,
    "signalen": [
     {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
      "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
      "bron": "Google News",
      "a": 0,
@@ -1463,8 +1465,8 @@
      "groei": 0
     },
     {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
      "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
      "bron": "Google News",
      "a": 0,
@@ -1490,8 +1492,8 @@
      "groei": 3
     },
     {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
      "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
      "bron": "Google News (vacatures)",
      "a": 1,
@@ -1499,8 +1501,8 @@
      "groei": 0
     },
     {
-     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Nieuwsbode De Kop | Al het nieuws uit Steenwijkerland - DeKopvan.nl",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekhoQlhRR0IxanFKRzc5ejZFcnlEcWtsUHlVdml1NnZET0hQcG5FTXpIRzZBeW5XXzNrY3ZWVlpyaFhfdjhUWENldUozNlA1LWFUSEtBWFdWU1lrTGdjc21SVHU5ckZNazJtQlBwSEgyQ0Q2Rml2WThUY0NjOER3Ry1sQTFPcERiRUw2cnM0d3YxLVo1NE96Nmo1UkUwWmpYMUJTMEFfdHpMWWd1?oc=5",
+     "titel": "Bekijk nu de nieuwste vacatures op www.brugmediawerkt.nl - Zeewolde Actueel",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVORUJKcmxnMUZETnVCSGIzZzFXZVFpU0ZVZE1CeWpLMWstYVpEaDhhUXUyRFk5RjRreURhUUtaU1RwMzlSMW9ncmlKQkFEeWRZamVLRjNwUDNadlNmdzhSdTUwdFpPQ0E4NnpHSS03Mm9CNHpfWG1Jd08wRnI0eloxZUMxbnRJc0pSbG0wQUpuVUpwVTFna2NoTlR2eTB5RnRBZXBYdFhGZWdHZmZSRDJuZnNfX2s?oc=5",
      "datum": "Wed, 09 Dec 2026 12:54:17 GMT",
      "bron": "Google News (vacatures)",
      "a": 1,
@@ -2565,10 +2567,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Aardbeienbedrijf met groeipotentie in de verkoop - Agf.nl",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2lSNnRaOW94Z1hoNjdzd2RVa01DZ0JVckVhRnpzWGFaNXk5b0hNZW1GeVp3SmlSQVZBLVhmaDVXZlJzZFc2WVo5WVBvV3hNQWFsUnd0dVFfYi1WWmlveVRpQnpPRTk2RVBHa1cybUNDQlU4SGxybHJkR3h4NE5LNUVDQnZqbXpUM1hrag?oc=5",
+     "datum": "Mon, 29 Apr 2024 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Maatschap Blaak & Breederveld Accountants",
@@ -2610,10 +2622,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 46,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
+     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 4
+    }
+   ]
   },
   {
    "name": "Metis Audit B.V.",
