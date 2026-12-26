@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25 12:23:15.685257",
+ "gegenereerd": "2026-12-26 11:59:39.312092",
  "bron": "Masterlijst-CSV (Big 4 + AV-Top 50) + Google News (+vacatures) + accountant.nl + AFM",
  "let_op": "Scores zijn keyword-based, geen AI. Signalen bevatten echte titels, datums en links.",
  "leads": [
@@ -476,6 +476,15 @@
      "groei": 3
     },
     {
+     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
+     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    },
+    {
      "titel": "De Jong & Laan doet met CROP grootste overname tot dusver - Accountant.nl",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTFPY0NGMWVyQk4tZlZXSTJTVWgxNkpfSko2U1lwcjJ0Smt0YzVfdnlWNXBCOFNnNmliQWFReXUwZmRNckxVOEhWb0h2VkFldGxUcWpjb05uU0UwODQ0ZGM3ejVET3FSSU9uazNZNWpTRHk2aFlmNDA4T0x1SHl0U3dpTVlMZXRUSU5taGlZMHc2SjdHczZkNUIydUdMUQ?oc=5",
      "datum": "Tue, 12 May 2026 07:00:00 GMT",
@@ -497,15 +506,6 @@
      "titel": "De Jong & Laan kondigt overname aan van branchegenoot CROP - Consultancy.nl",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUG1KVERCcjgxa2dlRzJJNnFEYnlXaTh5RkZTSlFWRUphLW1qNEI5MElOTG9Rb251eHVCdzR1aVY0ZFZzTGtPM1VmRXo5d202cC1rd0NDbVZpRnExT084Q3JaRFBWNmhfdk9tR0VBSWE0bko5ZWh4ek5DYlhwV3otVWFUcS1wcGk3ay11TTRCR1RpLURjNnRQTkxxbEvSAaIBQVVfeXFMUGs4UkdYeU1GZnRHcW0zYXRQOHlEQ3BuZXU4QmlIUXY3a2tnQVZGNWRacGpNaW9aTUVYRjh2RENrYXQ3dHJRb0x2dmFqYjFDQVprczdxMWkzSWZIYS1HR1UxY01SMTJPMU5NOVhHQ3lCQVhwWWFUZjczeHNmX0pDQnFDeTRKdzJXenREYzhCTmN5WTY3N1RVVWpBU2dJRWlyakpR?oc=5",
      "datum": "Wed, 13 May 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 3
-    },
-    {
-     "titel": "De Jong & Laan rondt overname CROP af - Accountancy Vanmorgen ·",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGhVSE9OU0pzUkxJdFZ2MjVhTTNMQm9YS3JES2ZKNmdpUkwzcVpYcnUyN0FrOXFlQ09Bam1EZEpwZ2l2ckdrT0wwclJncy1NNDBwVkJOSUhfckJ3aGJIdFFVQ3dzcjVESGgzX2xpQ0FSMjZ4b3NfaDRFdXdNcU4tS3NGTlhqODBnMm9J?oc=5",
-     "datum": "Wed, 02 Sep 2026 07:00:00 GMT",
      "bron": "Google News",
      "a": 0,
      "b": 0,
@@ -1333,10 +1333,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 38,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Audit & assurance voeren de uitbundige wereldwijde groei van BDO aan - Accountantweek",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDVZamNqTnhOUVpVMm1DUkZzcm9kM1RtTHo2OWwyQkhLU08tdG1wbUplWTlhVWtxUjNFRmZLLWJiUVJ6eFRQOTlWcVRfaERlRURmQXRuUnVtUUdTMGVFb2ZNN29RR1ZSTVBmYlZST3NrQ2tubW9BTkFfTWVNMU9QVlhxczBaT2wxOHlkeERoVVRGWDVlYUdUQ1FPRFEtakpKa1dz?oc=5",
+     "datum": "Thu, 10 Dec 2026 14:37:32 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 2
+    }
+   ]
   },
   {
    "name": "Audit 4you B.V.",
@@ -2239,10 +2249,20 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 30,
+   "score_out": 42,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": []
+   "signalen": [
+    {
+     "titel": "Exclusief interview: CEO Rob Hermans over overname Fletcher Hotels - Hospitality Management",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXEtNWdTanVpOHo3U3hIR1lqb2RXSWtDMVJlaFNlSXJYZ0lZakNrQmRVcGJNYU5ucVhqVnJxdVBWMFJqMXFxTnRJVWZUeFQ3cWFZdmtsQ2RCbTFvRlpBLTF4bW1wTk5fQUk4VE8wRThseGpfNmNUMTRrWnRhc0FiY1Y2T2FRT0pEdGZRN2F4ajcxMGxNQVUtV3BKRGZudVZ1NTA0T2Nn?oc=5",
+     "datum": "Mon, 26 Oct 2026 07:00:00 GMT",
+     "bron": "Google News",
+     "a": 0,
+     "b": 0,
+     "groei": 3
+    }
+   ]
   },
   {
    "name": "Horatio, Audit en Assurance B.V.",
@@ -2584,20 +2604,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 38,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Aardbeienbedrijf met groeipotentie in de verkoop - Agf.nl",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2lSNnRaOW94Z1hoNjdzd2RVa01DZ0JVckVhRnpzWGFaNXk5b0hNZW1GeVp3SmlSQVZBLVhmaDVXZlJzZFc2WVo5WVBvV3hNQWFsUnd0dVFfYi1WWmlveVRpQnpPRTk2RVBHa1cybUNDQlU4SGxybHJkR3h4NE5LNUVDQnZqbXpUM1hrag?oc=5",
-     "datum": "Mon, 29 Apr 2024 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 2
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Maatschap Blaak & Breederveld Accountants",
@@ -2639,20 +2649,10 @@
    "omzet": null,
    "internationaal": false,
    "eigenaar": "",
-   "score_out": 46,
+   "score_out": 30,
    "score_nl": 30,
    "vacatures": 0,
-   "signalen": [
-    {
-     "titel": "Femke van Krieken groeit door tot Manager Internal Audit & Risk bij Jumbo - Financieel Management",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUdzZ3JiT0J2dnBtc1lxTjJnQnVXdVdCd1o2dW0tWVpJNWFnVW5Yb0NCQV9yaWl1NkwzYkxPYjlYTUMxLUF0b0NhNTl2V0t0SzlLTGdSaFcwbkhyRnRvWGhVNzhYWTJ2Ni02Z0VLYmtPVUJfQ3BPajYwMXE0QjlBeC1oUzBMbDJMVU5kQW9pU0ppcUhpcUo2TXlKMXhqMnJ0RlFsVXJ5cWZVN3F3QlR1VmZkUQ?oc=5",
-     "datum": "Fri, 04 Sep 2026 07:00:00 GMT",
-     "bron": "Google News",
-     "a": 0,
-     "b": 0,
-     "groei": 4
-    }
-   ]
+   "signalen": []
   },
   {
    "name": "Metis Audit B.V.",
